@@ -26,9 +26,9 @@ We also use the sinusoidal time embeddings, injected into every residual block.
 
 ## Training result
 
-The training loop was run with 50 epochs, batch size=128, using AdamW optimiser with learning rate=2e-4 on Colab G4 GPU
+The training loop was run with 60 epochs, batch size=128, using AdamW optimiser with learning rate=2e-4 on Colab G4 GPU
 
-The training took about 20 minutes. The final loss is 0.069
+The training took about 20 minutes. The final loss is 0.1138
 
 ## How to run
 
@@ -40,8 +40,6 @@ Download the trained weights: [final_diffusion_model.pt](https://github.com/An96
 
 ## References
 
--Foster, D. (2023). Generative deep learning: Teaching machines to paint, write, compose, and play (2nd ed.). O’Reilly Media.
+-Jonathon Ho et al., “Denoising Diffusion Probabilistic Models,” https://arxiv.org/abs/2006.11239
 
--Jonathon Ho et al., “Denoising Diffusion Probabilistic Models,” June 19, 2020, https://arxiv.org/abs/2006.11239
-
--Hugging Face "Annotated Diffusion", https://huggingface.co/blog/annotated-diffusion.
+-Tim Salimans & Jonathan Ho, "PROGRESSIVE DISTILLATION FOR FAST SAMPLING OF DIFFUSION MODELS", https://arxiv.org/pdf/2202.00512
